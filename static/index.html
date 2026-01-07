@@ -1,0 +1,69 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Data Analyst</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-container">
+    <aside class="sidebar">
+        <div class="logo-area">
+            <div class="logo-icon">📊</div>
+        </div>
+        
+        <nav class="nav-links">
+            <button class="nav-btn active" title="New Chat">➕</button>
+            <button class="nav-btn" title="History">🕒</button>
+            <button class="nav-btn" title="Settings">⚙️</button>
+        </nav>
+
+        <div class="bottom-actions">
+            <button id="theme-toggle" class="nav-btn" title="Toggle Theme">🌙</button>
+        </div>
+    </aside>
+
+    <main class="chat-column">
+        <header class="chat-header">
+            <h2>Data Analyst AI (Gemini)</h2>
+            <div class="live-mode-toggle">
+                <label for="live-mode" style="font-size: 12px; margin-right: 5px;">Live Auto-Refresh</label>
+                <input type="checkbox" id="live-mode">
+            </div>
+        </header>
+
+        <div id="chat-history" class="chat-history">
+            <div class="message ai-message">
+                Hello! I am your Enterprise Data Analyst. How can I help?
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="input-wrapper">
+                <textarea id="prompt" placeholder="Ask a question..." rows="1"></textarea>
+                <button id="submit">➤</button>
+            </div>
+        </div>
+    </main>
+
+    <aside id="artifact-panel" class="artifact-panel hidden">
+        <div class="artifact-header">
+            <h3 id="artifact-title">Visualization</h3>
+            <div class="artifact-actions">
+                <button id="download-png">📷</button>
+                <button id="download-csv">⬇️</button>
+                <button id="close-artifact">✖</button>
+            </div>
+        </div>
+        <div id="artifact-content" class="artifact-content"></div>
+    </aside>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
